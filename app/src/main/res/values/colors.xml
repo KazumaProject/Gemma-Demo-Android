@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="clay_light">#F3EBDD</color>
+    <color name="moss_dark">#3F5C39</color>
+    <color name="ink_dark">#1F1D1A</color>
+    <color name="alert">#B93A2F</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
